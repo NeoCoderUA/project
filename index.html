@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій HTML сайт</title>
+
+    <style>
+        body {
+            background-color: #f0f4f8;
+            color: #222;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        ul, ol {
+            margin-left: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 10px;
+            display: block;
+            margin: 20px auto;
+        }
+
+        a {
+            color: blue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        form {
+            background-color: white;
+            padding: 20px;
+            width: 400px;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: navy;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Заголовки -->
+    <h1>Ласкаво просимо на мій сайт по продажу б/у речей</h1>
+
+    <h2>Про сайт</h2>
+    <p>
+        Це приклад HTML сторінки з використанням текстової розмітки,
+        списків, таблиць, зображень, посилань та форми зворотного зв'язку.
+    </p>
+
+    <!-- Маркований список -->
+    <h2>Переваги мого магазину</h2>
+    <ul>
+        <li>Простий у пошуку товару</li>
+        <li>простий та доступний товар </li>
+        <li>відправка товару за 1 день </li>
+    </ul>
+
+    <!-- Нумерований список -->
+    <h2>Товари магазину</h2>
+    <ol>
+        <li>самокат Kugoo g2 pro</li>
+        <li>бабин сарай</li>
+        <li>велосипед</li>
+        <li>комп'ютер</li>
+    </ol>
+
+    <!-- Таблиця -->
+    <h2>Товари</h2>
+
+    <table>
+        <tr>
+            <th>самокат Kugoo g2 pro</th>
+            <th>бабин сарай</th>
+            <th>велосипед</th>
+			<th>комп'ютер</th>
+        </tr>
+
+        <tr>
+            <td>HTML</td>
+            <td>1 місяць</td>
+            <td>500 грн</td>
+        </tr>
+
+        <tr>
+            <td>CSS</td>
+            <td>1 місяць</td>
+            <td>600 грн</td>
+        </tr>
+
+        <tr>
+            <td>JavaScript</td>
+            <td>2 місяці</td>
+            <td>1200 грн</td>
+        </tr>
+    </table>
+
+    <!-- Зображення -->
+    <h2>Приклад зображення</h2>
+
+    <img src="https://handmade-hub.ua/yak-samostijno-rozrobyty-logotyp-dlya-kompaniyi/
+         alt="Логотип КОКА-КОЛА">
+
+    <!-- Посилання -->
+    <h2>Корисні посилання</h2>
+
+    <p>
+        Зовнішнє посилання:
+        <a href="https://developer.mozilla.org/uk/" target="_blank">
+            MDN Web Docs
+        </a>
+    </p>
+
+    <p>
+        Внутрішнє посилання:
+        <a href="#form">Перейти до форми</a>
+    </p>
+
+    <!-- Форма -->
+    <h2 id="form">Форма зворотного зв'язку</h2>
+
+    <form>
+        <label>Ваше ім'я:</label>
+        <input type="text" placeholder="Введіть ім'я">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Введіть email">
+
+        <label>Повідомлення:</label>
+        <textarea rows="5" placeholder="Ваше повідомлення"></textarea>
+
+        <button type="submit">Відправити</button>
+    </form>
+
+</body>
+</html>
